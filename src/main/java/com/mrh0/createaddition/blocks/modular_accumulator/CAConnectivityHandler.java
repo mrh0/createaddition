@@ -308,7 +308,7 @@ public class CAConnectivityHandler {
 		}
 
 		if (be instanceof ModularAccumulatorBlockEntity ienergyBE && ienergyBE.hasAccumulator()) {
-			ienergyBE.getEnergy().setEnergy(toDistribute);
+			ienergyBE.getEnergy().setEnergy(Math.min(maxCapacity, toDistribute));
 		}
 
 		if (be instanceof ModularAccumulatorBlockEntity ienergy && ienergy.hasAccumulator()) {
